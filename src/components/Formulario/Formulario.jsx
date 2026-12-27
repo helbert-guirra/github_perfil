@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const Formulario = (props) => {
+const Formulario = () => {
     const [materiaA, setMateriaA] = useState(0);
     const [materiaB, setMateriaB] = useState(0);
     const [materiaC, setMateriaC] = useState(0);
